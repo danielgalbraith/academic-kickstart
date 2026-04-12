@@ -77,21 +77,25 @@ I'm excited about emerging tech in the AI/ML space, and applying deep technical 
 **Areas of expertise:**
 
 **Product & program leadership:**
+
 - Product strategy & vision for AI/ML systems
 - Technical program management & cross-functional execution
 - Stakeholder management & communications
 - Roadmap development & planning
 
 **AI/ML expertise:**
+
 - LLM strategy (data generation, labeling and evaluation)
 - NLP (ASR, TTS, NLU) and Human Language Technology
 - Machine Learning & Deep Learning (classification models, prototyping)
 
 **Data science & analytics:**
+
 - Experimental design, A/B testing
 - Evaluation metrics, KPIs, hypothesis testing
 - Statistical analysis, data modeling
 
 **Technical proficiencies:**
+
 - Python, R, SQL (for data analysis & research)
 - Git, Unix
