@@ -18,14 +18,48 @@ date_format = "Jan 2006"
 #   Leave `date_end` empty if it's your current employer.
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 [[experience]]
-  title = "Linguist"
+  title = "Product Manager (Rotator)"
+  company = "Google"
+  company_url = "about.google"
+  location = "Mountain View, CA"
+  date_start = "2025-10-01"
+  date_end = ""
+  description = """
+  PM rotation in Ad Traffic Quality.
+  """
+
+[[experience]]
+  title = "Senior Technical Program Lead, AI/ML"
+  company = "Google"
+  company_url = "about.google"
+  location = "Mountain View, CA"
+  date_start = "2025-05-01"
+  date_end = ""
+  description = """
+  Promoted to L5 IC (May 2025)
+  · Launched a new user harm metric pipeline, providing key product insights by sizing the footprint of ~10B high-risk impressions across ~1.7T monthly ads.
+  · Enhanced advertiser transparency by negotiating cross-org delivery of key improvements to customer-facing help center and internal enforcement guidelines for 14 policies covering 3 premium surfaces.
+  · De-risked a complex infrastructure migration for a core advertiser notifications & appeals system, driving clarity across multiple engineering teams to safeguard delivery.
+  """
+
+[[experience]]
+  title = "Technical Program Lead, AI/ML"
   company = "Google"
   company_url = "about.google"
   location = "Mountain View, CA"
   date_start = "2021-07-26"
-  date_end = ""
+  date_end = "2025-05-01"
   description = """
-  Cross-functional work in Ads and Human Computation.
+  Ads Safety ML
+  · Orchestrated a large-scale operational migration for ML products across 5 organizations and 3 product areas. Owned the execution plan, managed cross-org dependencies, and mitigated project risks to ensure the seamless transfer of a $15M operation responsible for 73M data labels annually.
+  · Delivered +$119M ARR by driving the execution of new LLM and human data pipelines for YouTube ad classification models, which improved model precision by 12% and reduced harmful ad content by 13%.
+  · Drove -20% in annual operational savings by conducting deep-dive analysis of ML data pipelines, identifying key inefficiencies, and partnering with PM & Eng to execute the new optimized strategy.
+  · Pioneered a new LLM labeling strategy to solve critical roadblocks in ad classification. Led the program from prototype to the successful delivery of a high-quality dataset of >800K examples, enabling next-gen model development.
+
+  Scopes:
+  2024-2025: TPM for content-based ads policy on Google O&O surfaces.
+  2023-2024: ML Data Strategy & Ops for NextGen modeling (LLM & production models).
+  2021-2023: ML Data Eng, Ops & Analysis for publisher controls (brand & user safety).
   """
   
 [[experience]]
