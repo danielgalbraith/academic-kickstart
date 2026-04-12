@@ -79,7 +79,7 @@ Scopes:
 [[experience]]
   title = "NLP Scientist"
   company = "Mosaix"
-  company_url = "http://mosaix.ai"
+  company_url = "https://mosaix.ai"
   location = "Palo Alto, CA"
   date_start = "2018-11-05"
   date_end = "2020-04-01"
